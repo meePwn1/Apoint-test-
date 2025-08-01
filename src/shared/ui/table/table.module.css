@@ -1,0 +1,32 @@
+.table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.thead {
+}
+.tbody {
+}
+.tfoot {
+}
+.tr {
+}
+
+.th {
+	position: relative;
+	height: 3.25rem;
+	padding: 0 0.5rem;
+	text-align: left;
+	font-weight: bold;
+	border: 1px solid #000;
+}
+
+.td {
+	height: 3rem;
+	padding: 0 0.5rem;
+	border: 1px solid #000;
+}
+
+.caption {
+	margin-top: 1rem;
+}
