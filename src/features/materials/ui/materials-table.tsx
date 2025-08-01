@@ -65,7 +65,7 @@ export const MaterialsTable = <T extends MaterialsResponse>({ columns, data }: P
 				<tbody>
 					{flatRows
 						.filter(row => row.isVisible)
-						.map((row, rowIndex) => {
+						.map(row => {
 							const rowStyles = getRowStyles(row.type)
 							return (
 								<tr key={row.id} style={rowStyles}>
